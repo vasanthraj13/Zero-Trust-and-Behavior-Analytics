@@ -1,0 +1,1 @@
+import{j as e}from"./index-CsEl2lvF.js";function o(){return e.jsxs("div",{children:[e.jsx("h2",{children:"Access Blocked"}),e.jsx("p",{children:"Your session has been blocked due to high risk. Contact security for help."})]})}export{o as default};
